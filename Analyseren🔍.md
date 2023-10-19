@@ -14,10 +14,8 @@ Ik twijfelde over het gebruik van Angular of Blazor. Ik heb onderzoek zitten doe
 
 Voor de headless cms twijfel ik tussen [Storyblok](https://www.storyblok.com/a/headless-cms?utm_source=google&utm_medium=cpc&utm_campaign=AWA_Headless_CMS_Core_GA_SEA&utm_content=product&gad=1&gclid=CjwKCAjwvrOpBhBdEiwAR58-3NIFjmPX9fLR9OHcE7H2xFwhToRSDGYVlNkG3CUcWuS_bKuiKZ9YVBoCVWQQAvD_BwE) en [Contentful](https://www.contentful.com/free-cms/?utm_source=google&utm_medium=search-paid&utm_campaign=DEPT_SEM_GOOG_NonBrand_SI_Low_CMS-ROW_Lead_CPL_BAU&utm_content=&utm_term=best%20free%20headless%20cms&gad=1&gclid=CjwKCAjwp8OpBhAFEiwAG7NaEhBIMpMgCaqPLoSgRZUA1AScncN3PMLdPsPv0k4f9ybmesbhj76XfBoCeroQAvD_BwE). beide bieden een gratis optie aan, zo ik kan ze gebruiken voor de opdracht. Ik heb een blog gelezen die deze twee vergelijken op [takeit.agency](https://www.takeit.agency/blog/storyblok-vs-contentful). Deze blog is gebaseerd op Jamstack, ik gebruik dit volgens mij niet, maar het gaf me wel een mooie vergelijken.
 
-### Angular
 [Angular](https://angular.io/) is gemaakt door google, het maakt gebruik van javascript.het is een oudere framework en heeft een grote userbase er achter zitten met veel tutorials.
 
-### Blazor
 [Blazor](https://dotnet.microsoft.com/en-us/apps/aspnet/web-apps/blazor) is gemaakt door microsoft, het maakt gebruik van c#. Het is een nieuwe framework zo het heeft wijnig users en totorials.
 
 ### framework
