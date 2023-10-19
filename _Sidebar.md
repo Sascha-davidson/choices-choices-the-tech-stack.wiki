@@ -14,7 +14,7 @@
 
 [🔍 Analysis](./Analyseren🔍)  
 [🎨 Design](./Ontwerpen🎨)  
-[🏗️ Build](./build)  
+[🏗️ Build](./Bouwen🏗️)  
 [🌍 Integration](./integration)
 
 ## ✨ Extra's
