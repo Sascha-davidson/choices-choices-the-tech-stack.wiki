@@ -12,7 +12,7 @@
 
 ## 🔃 Development Life Cycle
 
-[🔍 Analysis](./analysis)  
+[🔍 Analysis](./Analyseren🔍)  
 [🎨 Design](./design)  
 [🏗️ Build](./build)  
 [🌍 Integration](./integration)
