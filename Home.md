@@ -1,2 +1,1 @@
-In dit project ga ik gebruik maken van een nieuwe framework en headless cms.  
-Ik kiez er voor om gebruik te maken van Angular en storyblok.
+Ik heb al een keer eerder aan deze opdracht gewerkt samen met een groep. Nu moeten we zelf variateren in framework en headless cms. Ik heb besloten om gezamenlijke onderdelen zelf opnieuw te maken zodat ik geen dingen over sla en eventueel onderdelen kan verbeteren met mijn eigen idee/image.
