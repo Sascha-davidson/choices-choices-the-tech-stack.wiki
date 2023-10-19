@@ -22,3 +22,5 @@ Here you can see the life prototype:<br>
 Ik (Sascha) heb met Ralph en Rosa de design besproken. Ik heb uitgelegd dat ik: "auto lay-out", "component" en "variabelen" heb gebruikt om een technisch beter en interactievere ontwerp te maken, hierover kreeg ik positieve feedback. Daarna heb ik met hun besproken hoe het ontwerp nog gaat veranderen en heb ik mee zitten denken hoe we iets het best kunnen aanpakken. Ik ben blijven doorvragen zodat ik een goed beeld heb van wat hun nog willen maken/hebben. 
 
 Ik heb goed geluisterd naar de punten die ze benoemde die nog moeten veranderen en gemaakt moeten worden, ik heb hierover feedback gegeven over hoe het misschien handig is om te veranderen/maken. Ik heb dingen die wij besproken hebben heb ik samengevat en deze als vraag terug gesteurd naar hun zodat ik het geverifieer om fouten te vermijden.
+
+# hier beginnen mijn eigen en nieuwe ontwerpen
