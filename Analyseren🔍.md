@@ -20,5 +20,8 @@ Voor de headless cms twijfel ik tussen [Storyblok](https://www.storyblok.com/a/h
 ### Blazor
 [Blazor](https://dotnet.microsoft.com/en-us/apps/aspnet/web-apps/blazor) is gemaakt door microsoft, het maakt gebruik van c#. Het is een nieuwe framework zo het heeft wijnig users en totorials.
 
+### framework
+Ik ga voor [Angular](https://angular.io/) omdat het javascript gebruikt inplaats van c#, het lijk mij niet handig om helemaal een nieuwe taal te leren en omdat het ouder is heeft het meer tutorial, blog's en informatie bronnen.
+
 ### headless cms
  Ik ga voor [Storyblok](https://www.storyblok.com/a/headless-cms?utm_source=google&utm_medium=cpc&utm_campaign=AWA_Headless_CMS_Core_GA_SEA&utm_content=product&gad=1&gclid=CjwKCAjwvrOpBhBdEiwAR58-3NIFjmPX9fLR9OHcE7H2xFwhToRSDGYVlNkG3CUcWuS_bKuiKZ9YVBoCVWQQAvD_BwE) omdat het een Visual Editor heeft vergeleken [Contentful](https://www.contentful.com/free-cms/?utm_source=google&utm_medium=search-paid&utm_campaign=DEPT_SEM_GOOG_NonBrand_SI_Low_CMS-ROW_Lead_CPL_BAU&utm_content=&utm_term=best%20free%20headless%20cms&gad=1&gclid=CjwKCAjwp8OpBhAFEiwAG7NaEhBIMpMgCaqPLoSgRZUA1AScncN3PMLdPsPv0k4f9ybmesbhj76XfBoCeroQAvD_BwE). Ik zie verder niet een groot verschil in gebruik wijze naast de Visual Editor. Daarom ga ik [Storyblok](https://www.storyblok.com/a/headless-cms?utm_source=google&utm_medium=cpc&utm_campaign=AWA_Headless_CMS_Core_GA_SEA&utm_content=product&gad=1&gclid=CjwKCAjwvrOpBhBdEiwAR58-3NIFjmPX9fLR9OHcE7H2xFwhToRSDGYVlNkG3CUcWuS_bKuiKZ9YVBoCVWQQAvD_BwE) gebruiken.
