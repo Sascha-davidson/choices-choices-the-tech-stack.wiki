@@ -16,7 +16,7 @@ I have also come up with different names and club names, now we can adjust the d
 <img width="700" alt="club list" src="https://github.com/luukbrauckmann/fdnd-s14-l1/assets/112861160/27cf9c58-e83c-4fdc-8cd8-a4bc77f62c7d">
 
 Here you can see the life prototype:<br>
-[Bekijk figma prototype](https://www.figma.com/proto/8ky1bKZd1AVCQKnPlJDUhL/ulti.tv?type=design&node-id=43-50552&t=5l9ZgnDgnQpwI0JF-0&scaling=scale-down&page-id=43%3A49308&starting-point-node-id=43%3A49309)
+[Bekijk figma prototype](https://www.figma.com/proto/8ky1bKZd1AVCQKnPlJDUhL/ulti.tv?type=design&node-id=43-49309&t=5l9ZgnDgnQpwI0JF-0&scaling=scale-down&page-id=43%3A49308&starting-point-node-id=43%3A49309)
 
 ## Design bespreken
 Ik (Sascha) heb met Ralph en Rosa de design besproken. Ik heb uitgelegd dat ik: "auto lay-out", "component" en "variabelen" heb gebruikt om een technisch beter en interactievere ontwerp te maken, hierover kreeg ik positieve feedback. Daarna heb ik met hun besproken hoe het ontwerp nog gaat veranderen en heb ik mee zitten denken hoe we iets het best kunnen aanpakken. Ik ben blijven doorvragen zodat ik een goed beeld heb van wat hun nog willen maken/hebben. 
