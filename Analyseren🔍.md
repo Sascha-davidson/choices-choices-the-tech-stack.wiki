@@ -6,6 +6,9 @@ Ik heb tijdens de briefing goed zitten luisteren wat de opdracht is. Ik heb nota
 <img width="800" alt="Onderzoek" src="https://github.com/Sascha-davidson/choices-choices-the-tech-stack/assets/112861160/92e78489-0f1c-4a4d-bd9c-4ce834a1dcb8">
 <img width="800" alt="Onderzoek" src="https://github.com/Sascha-davidson/choices-choices-the-tech-stack/assets/112861160/0e5ae62b-f6b3-4a91-94c6-a57d52c04fb6">
 
+## DeBriefing
+De eerste debriefing is gemaakt door een teamlid, maar nu we zelf verdergaan in dit project lijkt het mij handig om zelf nog een debriefing te schrijven. Door dit te doen kan ik voor mezelf duidelijk maken wat de opdracht is en wat ik moet gaan doen. Hieronder kan je de debriefing zien die ik heb geschreven.
+
 ## framework en headless smc
 Ik twijfelde over het gebruik van Angular of Blazor. Ik heb onderzoek zitten doen daar de verschillen om te kijken wat voor mij en het project beter zou werken. Er zit een best groot verschil tussen de 2 frameworks, ik heb een blog op [fabrity.com](https://fabrity.com/blog/blazor-vs-angular-which-is-better-for-web-development-in-2023/) gelezen die het verschil omschrijf. Ook heb ik andere vragen in google gesteld voor meer duidelijkheid. 
 
