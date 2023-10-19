@@ -1,4 +1,4 @@
-## Bestaand ontwerp
+# Bestaand ontwerp
 De eerste ontwerp is gemaakt door Ralph en Rosa, dit hebben hun gedocumenteerd op de github van luuk. Ik heb hun bestande ontwerp zitten bewerken/verbeteren. Ik ga het ontwerp nu zelf nog aanpassen maar neem hun ontwerp mee in mijn design. Ik wil een andere roette op met de UX van de website, hiervoor ga ik het design aanpassen.
 
 ## prototype animations
