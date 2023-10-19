@@ -1,4 +1,4 @@
-# Bestaand ontwerp
+## Bestaand ontwerp
 De eerste ontwerp is gemaakt door Ralph en Rosa, dit hebben hun gedocumenteerd op de github van luuk. Ik heb hun bestande ontwerp zitten bewerken/verbeteren. Ik ga het ontwerp nu zelf nog aanpassen maar neem hun ontwerp mee in mijn design. Ik wil een andere roette op met de UX van de website, hiervoor ga ik het design aanpassen.
 
 ## prototype animations
@@ -23,4 +23,4 @@ Ik (Sascha) heb met Ralph en Rosa de design besproken. Ik heb uitgelegd dat ik: 
 
 Ik heb goed geluisterd naar de punten die ze benoemde die nog moeten veranderen en gemaakt moeten worden, ik heb hierover feedback gegeven over hoe het misschien handig is om te veranderen/maken. Ik heb dingen die wij besproken hebben heb ik samengevat en deze als vraag terug gesteurd naar hun zodat ik het geverifieer om fouten te vermijden.
 
-# hier beginnen mijn eigen en nieuwe ontwerpen
+## hier beginnen mijn eigen en nieuwe ontwerpen
