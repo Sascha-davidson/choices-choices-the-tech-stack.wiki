@@ -1,3 +1,11 @@
+## Briefing
+
+Ik heb tijdens de briefing goed zitten luisteren wat de opdracht is. Ik heb notaties gemaakt van wat we moeten maken en wat we daar voor nodig hebben. Ik ben blijven doorvragen om zo veel mogelijk van de opdracht te weten. Tijdens en na afloop herhaalde ik besproken onderdelen om te verifiëren dat ik het inderdaad goed begrijp. Nu denk ik een goed beeld heb van wat de opdracht is en moet gaan worden.
+
+<img width="800" alt="Onderzoek" src="https://github.com/Sascha-davidson/choices-choices-the-tech-stack/assets/112861160/bfdc7903-d74b-4243-ba36-43a848c395ef">
+<img width="800" alt="Onderzoek" src="https://github.com/Sascha-davidson/choices-choices-the-tech-stack/assets/112861160/92e78489-0f1c-4a4d-bd9c-4ce834a1dcb8">
+<img width="800" alt="Onderzoek" src="https://github.com/Sascha-davidson/choices-choices-the-tech-stack/assets/112861160/0e5ae62b-f6b3-4a91-94c6-a57d52c04fb6">
+
 ## framework en headless smc
 Ik twijfelde over het gebruik van Angular of Blazor. Ik heb onderzoek zitten doen daar de verschillen om te kijken wat voor mij en het project beter zou werken. Er zit een best groot verschil tussen de 2 frameworks, ik heb een blog op [fabrity.com](https://fabrity.com/blog/blazor-vs-angular-which-is-better-for-web-development-in-2023/) gelezen die het verschil omschrijf. Ook heb ik andere vragen in google gesteld voor meer duidelijkheid. 
 
