@@ -1,5 +1,5 @@
 ## Bestaand ontwerp
-De eerste ontwerp is gemaakt door Ralph en Rosa, dit hebben hun gedocumenteerd op de github van luuk. Ik heb hun bestande ontwerp zitten bewerken/verbeteren. Ik ga het ontwerp nu zelf nog aanpassen maar neem hun ontwerp mee in mijn design. Ik wil een andere roette op met de ux van de website, hiervoor ga ik het design aanpassen.
+De eerste ontwerp is gemaakt door Ralph en Rosa, dit hebben hun gedocumenteerd op de github van luuk. Ik heb hun bestande ontwerp zitten bewerken/verbeteren. Ik ga het ontwerp nu zelf nog aanpassen maar neem hun ontwerp mee in mijn design. Ik wil een andere roette op met de UX van de website, hiervoor ga ik het design aanpassen.
 
 ## prototype animations
 Sascha went over the design and made the design interactive. This was done so that we were given the opportunity to send a prototype to the customer. The hoevers that were made were made with variable, prototype animations & smart animation, some are new techniques in figma that is still in beta. This may cause some pages or hover elements to jump slightly (we cannot do anything about this).
