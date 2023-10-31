@@ -23,7 +23,10 @@ Ik (Sascha) heb met Ralph en Rosa de design besproken. Ik heb uitgelegd dat ik: 
 
 Ik heb goed geluisterd naar de punten die ze benoemde die nog moeten veranderen en gemaakt moeten worden, ik heb hierover feedback gegeven over hoe het misschien handig is om te veranderen/maken. Ik heb dingen die wij besproken hebben heb ik samengevat en deze als vraag terug gesteurd naar hun zodat ik het geverifieer om fouten te vermijden.
 
-## hier beginnen mijn eigen en nieuwe ontwerpen
+# hier beginnen mijn eigen en nieuwe ontwerpen
+
+## nieuwe flow schets
+Ik weet dat we in dit project toch het bestaande team ontwerp moeten namaken. Ondanks dat wilde ik toch een eigen schets maken waarvan ik denk dat het de wens van de opdracht geven en gemak van de eindgebruiker verbeterd en tegemoet komt.
 
 IK heb een schets gemaakt van de flow van de app, note dit is hoe ik de app zie. Toen ik in een groepje werkte heb ik niet over het design hoeven na denken, deze heb ik alleen verbeterd. De design die is gemaakt komt niet overeen met alle goals van de opdracht gever. Daarom heb ik een schets gemaakt van de flow hoe ik de app zou willen laten werken. Deze schets heb ik gemaakt om de gebruik wijze die de opdrachtgever wilt te bekijken / kijken of het mogelijk is met een headless cms. De opdrachtgever wild een linkje kunnen versteuren naar de team captains die dan de team selecteert/aanmaakt de speler selecteert/aanmaakt en de type, date, locatie enz. van de match invult zodat hij dat niet meer hoeft te doen. Ik denk dat deze uitgang punt de wensen van de opdracht gever meer tegemoet kommen dan het ontwerp van onze team.
 
