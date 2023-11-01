@@ -68,4 +68,6 @@ export class CreatePlayerComponent {
 
 }
 ```
+Dit is alles dat nodig is om de component te laten werken en kunnen inplementeren op elke plek in je website.
 
+### routing
