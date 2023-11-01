@@ -22,4 +22,4 @@ Voor de headless cms twijfel ik tussen [Storyblok](https://www.storyblok.com/a/h
 Ik ga voor [Angular](https://angular.io/) omdat het javascript gebruikt inplaats van c#, het lijk mij niet handig om helemaal een nieuwe taal te leren en omdat het ouder is heeft het meer tutorial, blog's en informatie bronnen.
 
 ### headless cms
- Ik ga voor Contentful. Ik heb online meer informatie gevonden over mensen die contentful gebruiken, ik verwacht dat er ook meer documentatie en tutorials zijn voor deze headless cms. Als ik op youtube "angular headless cms" opzoek zijn de eerste video's over contentful vandaar dat het mij handig lijk om deze te gebruiken.
+ Ik ga voor [Contentful](https://www.contentful.com/)z. Ik heb online meer informatie gevonden over mensen die contentful gebruiken, ik verwacht dat er ook meer documentatie en tutorials zijn voor deze headless cms. Als ik op youtube "angular headless cms" opzoek zijn de eerste video's over contentful vandaar dat het mij handig lijk om deze te gebruiken.
